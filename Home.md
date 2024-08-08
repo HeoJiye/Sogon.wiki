@@ -1,1 +1,1 @@
-Welcome to the Sogon wiki!
+# 💬 프라이빗 SNS, 소곤
